@@ -1,0 +1,128 @@
+# ============================================
+# Qt / CMake 项目 .gitignore 文件
+# ============================================
+
+# 构建目录
+build/
+[Oo]ut/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.opensdf
+*.sdf
+*.db
+*.opendb
+
+# CMake 生成文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CMakeUserPresets.json
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+
+# Qt 相关
+.moc
+.obj
+.rcc
+.qt/
+.qmake.stash
+*.moc
+*.qrc.depends
+ui_*.h
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+*.qm
+*.qmlc
+*.jsc
+
+# Qt 构建输出
+*.exe
+*.app
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.manifest
+
+# Qt 元类型文件
+meta_types/
+qmltypes/
+*.qmltypes
+
+# 编译中间文件
+*.o
+*.obj
+*.gcno
+*.gcda
+
+# IDE 和编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-*
+*.code-workspace
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+*.bak
+*.backup
+*.autosave
+
+# 用户特定文件
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# 项目特定忽略（根据实际需要调整）
+# 如果要保留 .vscode/ 目录中的某些配置文件，请取消注释以下行：
+!.vscode/c_cpp_properties.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# 日志文件
+*.log
+build.log
+
+# 文档生成
+doxygen/
+docs/_build/
+
+# 测试覆盖率
+coverage/
+*.gcov
+
+# 包管理
+conan/
+conanfile.*
+conaninfo.txt
+conanbuildinfo.*

@@ -1,0 +1,10 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/qml">
+        <file>../qml/Main.qml</file>
+        <file>../qml/RequestPanel.qml</file>
+        <file>../qml/MetricsPanel.qml</file>
+        <file>../qml/ResponseViewer.qml</file>
+        <file>../qml/ChartView.qml</file>
+    </qresource>
+</RCC>
